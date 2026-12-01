@@ -311,30 +311,28 @@
       }
     },
     "TUPRS": {
-      "analyzed_at": "2026-10-29",
-      "analysis_price": 355.0,
+      "analyzed_at": "2026-12-01",
+      "analysis_price": 332.0,
       "input_fingerprint": "a4f33fec8c2bd6ecffe1f21ea695bb5df9150bd69ebe5a8ab2b5a54650ed0bda",
       "cache_version": "PERSISTENT_MULTI_AGENT_V3_STABILITY_GUARD",
       "result": {
-        "alpha_score": 64,
+        "alpha_score": 57,
         "data_confidence": 85,
-        "bear_fv": 280.0,
+        "bear_fv": 265.0,
         "base_fv": 480.0,
         "bull_fv": null,
         "base_revision_status": "UNCHANGED",
-        "base_revision_evidence": [
-          "Önceki analize kıyasla yeni bir bilanço veya operasyonel veri açıklanmadığı için Base FV seviyesi korunmuştur."
-        ],
+        "base_revision_evidence": [],
         "upside_case_status": "UNSUPPORTED",
         "upside_evidence": [],
-        "thesis_summary": "TUPRS, güçlü nakit üretimi ve net nakit bilançosuyla finansal yapısını korurken, mevcut hisse fiyatı 480 TL makul değerine göre belirgin bir iskonto sunmaktadır. Rafineri marjlarındaki olası döngüsel yavaşlama riskine rağmen yüksek operasyonel kârlılık şirketin değerleme potansiyelini desteklemeyi sürdürmektedir.",
+        "thesis_summary": "TUPRS, yüksek nakit üretimi ve net nakit pozisyonuyla finansal olarak dayanıklı bir yapı sunarken sektörün döngüsel riskleri hisse üzerinde baskı oluşturmaktadır. Düşük F/K çarpanı belirgin bir değer alanı yaratsa da yeni bir temel veri olmadan yukarı yönlü hedef güncellemesi yapılmamıştır.",
         "catalysts": [
-          "Şirketin işletme nakit akışının net kâra oranının 2,66 seviyesinde gerçekleşmesi, elde edilen kârın son derece kaliteli ve nakde dönüşebilir olduğunu gösterir.",
-          "Net finansal borcun özkaynaklara oranının -0,28 olması, net nakit pozisyonu sayesinde olası faiz şoklarına ve finansal dalgalanmalara karşı güçlü bir kalkan sunar."
+          "İşletme nakit akışının net kârı 2.66 kat aşması, elde edilen yüksek operasyonel kârlılığın gerçek nakit üretimine dönüştüğünü açıkça kanıtlamaktadır.",
+          "Şirketin net finansal borçsuz yapısı ve -0.28 net borç oranı, olası marj daralmalarında bilanço esnekliğini ve finansal dayanıklılığı korumaktadır."
         ],
         "risks": [
-          "Düşük F/K oranı, küresel rafineri marjlarında yaşanabilecek olası döngüsel zirve sonrası düşüşlerin piyasa tarafından önceden fiyatlandığına işaret eder.",
-          "Özsermaye kârlılığının %21,86 seviyesinde kalması, olası bir marj daralmasında uzun vadeli hissedar değeri yaratma hızının yavaşlayabileceğini gösterir."
+          "Hisse fiyatındaki 60 günlük %13.01'lik geri çekilme, piyasanın döngüsel marj zirvesine ulaşıldığı yönündeki çekincelerini doğrudan yansıtmaktadır.",
+          "Sektörel rafineraj marjlarındaki olası normalleşme ve maliyet baskıları, mevcut %21.86'lık özkaynak kârlılığının devamlılığı üzerinde risk yaratmaktadır."
         ],
         "verdict": "ATTRACTIVE",
         "_llm_provider": "gemini-primary",
@@ -343,9 +341,9 @@
         "fundamental_change_evidence": [],
         "ticker": "TUPRS",
         "name": "TUPRS",
-        "price": 355.0,
-        "_bear_case": "TUPRS, her ne kadar düşük F/K oranına sahip görünse de küresel rafineri marjlarındaki olası döngüsel zirvelere ve jeopolitik risklere karşı son derece savunmasızdır. Mevcut güçlü kârlılık ve nakit akışları geçici bir konjonktürün eseri olup, uzun vadeli sürdürülebilirlik açısından ciddi soru işaretleri barındırmaktadır.",
-        "_bull_case": "TUPRS, %319.87 net kâr büyümesi ve 2.66'lık güçlü nakit dönüşüm oranıyla operasyonel başarısını finansallarına yansıtmaktadır. Negatif net finansal borç yapısı ve brüt marjlarındaki %5.81'lik iyileşme, şirketin mevcut fiyat seviyelerindeki potansiyelini desteklemektedir.",
+        "price": 332.0,
+        "_bear_case": "TUPRS, 6.38 gibi düşük görünen F/K oranına rağmen döngüsel bir zirve kârı döneminde olabileceği için klasik bir değer tuzağı adayıdır. 60 günlük %13.01'lik fiyat düşüşü, piyasanın bu kârların sürdürülemez olduğunu ve marjlardaki olası daralmaları fiyatlamaya başladığını göstermektedir.",
+        "_bull_case": "TUPRS, %42.81 ciro büyümesi ve %319.87 net kâr artışı ile operasyonel kârlılığını güçlü bir şekilde yukarı taşımaktadır. Net finansal borç/özsermaye oranının -0.28 seviyesinde olması ve işletme nakit akışının net kârı 2.66 kat aşması, bilançonun ve nakit kalitesinin değerleme çarpanı olan 6.38 F/K'yı desteklemesini sağlamaktadır.",
         "_value_trap_risk": 65,
         "llm_trace": {
           "bear": {
@@ -361,16 +359,16 @@
             "model": "gemini-3.6-flash"
           }
         },
-        "data_confidence_raw": 85,
+        "data_confidence_raw": 90,
         "low_liquidity_flag": false,
-        "screening_score": 69.4,
+        "screening_score": 75.5,
         "cap_bucket": "Büyük",
-        "score_valuation": 0.4876785714285714,
-        "score_momentum": 0.903796412181894,
-        "score_acceleration": 0.6503649635036497,
-        "score_margin": 0.7781526257244892,
-        "score_balance": 0.9090728951981046,
-        "score_divergence": 0.39378238341968913,
+        "score_valuation": 0.49493612436509155,
+        "score_momentum": 0.9163279347941145,
+        "score_acceleration": 0.651912568306011,
+        "score_margin": 0.7812831346070033,
+        "score_balance": 0.9111530896181155,
+        "score_divergence": 0.7599309153713298,
         "cfo_to_net_income": 2.66,
         "roe": 0.2186,
         "revenue_growth": 0.4281,
@@ -381,8 +379,8 @@
         "operating_margin_trend": 0.0668,
         "net_debt_to_equity": -0.28,
         "debt_to_equity": 0.87,
-        "_return_20d": -0.056478405315614655,
-        "_return_60d": 0.18966791844306985,
+        "_return_20d": -0.014836795252225476,
+        "_return_60d": -0.13011717740840945,
         "thesis_reused": false,
         "thesis_reanalysis_reason": "PERIODIC_30D_REVIEW"
       }
